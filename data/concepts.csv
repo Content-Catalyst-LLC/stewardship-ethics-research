@@ -1,0 +1,11 @@
+concept_key,concept_name,concept_family,definition_note
+stewardship,Stewardship,foundational,"Custodial responsibility for shared systems conditions resources and future possibilities."
+ethics,Ethics,foundational,"Normative inquiry into what ought to be done what should be protected and how conduct should be judged."
+responsibility,Responsibility,foundational,"Obligation to answer for decisions actions omissions and foreseeable consequences."
+justice,Justice,normative,"Fair distribution of burdens benefits voice risk protection and remedy."
+precaution,Precaution,decision_ethics,"Responsible restraint under uncertainty when harms may be severe irreversible or systemic."
+intergenerational_justice,Intergenerational Justice,temporal,"Obligations owed to future persons affected by present decisions."
+public_trust,Public Trust,institutional,"Institutional obligation to act with legitimacy accountability and care over shared goods."
+intrinsic_value,Intrinsic Value,environmental,"Value that does not depend solely on usefulness to human preferences."
+care,Care,relational,"Ethical attention to dependency vulnerability maintenance and relational responsibility."
+epistemic_responsibility,Epistemic Responsibility,knowledge,"Duty to handle evidence uncertainty data and communication truthfully and transparently."
